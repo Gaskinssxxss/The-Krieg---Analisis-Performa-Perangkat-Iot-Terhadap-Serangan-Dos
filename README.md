@@ -1,4 +1,4 @@
-# IoT Performa MQTT (UNRAM) — Testbed Headless
+# IoT Performa MQTT
 
 Proyek ini menyiapkan testbed headless untuk menganalisis performa MQTT (latensi, throughput, loss) pada jaringan IoT kampus.
 
