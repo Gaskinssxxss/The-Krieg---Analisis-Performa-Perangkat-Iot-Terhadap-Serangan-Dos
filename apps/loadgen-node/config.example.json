@@ -1,0 +1,9 @@
+{
+  "clients": 20,
+  "ratePerClient": 5,
+  "qos": 0,
+  "payloadBytes": 80,
+  "burstMs": 0,
+  "cycleMs": 1000,
+  "echoEvery": 0
+}

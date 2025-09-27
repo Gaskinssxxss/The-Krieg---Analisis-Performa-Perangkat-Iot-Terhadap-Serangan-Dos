@@ -1,0 +1,22 @@
+# Go
+**/*.exe
+**/*.dll
+**/*.test
+**/bin/
+**/dist/
+
+# Node
+**/node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Arduino / PlatformIO / VSCode
+.pio/
+.vscode/
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+
+# dump Dir
+/resource

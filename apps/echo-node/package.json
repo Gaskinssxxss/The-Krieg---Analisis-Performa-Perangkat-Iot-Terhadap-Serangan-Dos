@@ -1,0 +1,18 @@
+{
+  "name": "echo-node",
+  "version": "1.0.0",
+  "description": "Echo responder for MQTT RTT/2",
+  "type": "module",
+  "main": "src/echo.js",
+  "scripts": {
+    "start": "node src/echo.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mqtt": "^5.10.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
